@@ -136,7 +136,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offs
   <nav>
     <a href="#home" data-nav="home">Home</a>
     <a href="#research" data-nav="research">Research</a>
-    <a href="#teaching" data-nav="teaching">Teaching</a>
     <a href="#cv" data-nav="cv">CV</a>
   </nav>
 </div></header>
@@ -155,7 +154,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offs
 
   <section class="lede">
     <h2>About</h2>
-    <p>I am a Ph.D. student at the Indira Gandhi Institute of Development Research (IGIDR), Mumbai. My research interests lie in monetary economics, macro-finance and central bank communication. In my doctoral research, I study how monetary policy is transmitted to financial markets and institutions, both domestically and across borders. Using high-frequency data around monetary policy announcements, I explore how heterogeneity in investor composition, the complexity of central bank communication and firms&rsquo; financial constraints shapes monetary policy transmission.</p>
+    <p>I am a Ph.D. candidate in Economics at the Indira Gandhi Institute of Development Research (IGIDR), Mumbai. My research interests lie in monetary economics, macro-finance and central bank communication. In my doctoral research, I study how monetary policy is transmitted to financial markets and institutions, both domestically and across borders. Using high-frequency data around monetary policy announcements, I explore how heterogeneity in investor composition, the complexity of central bank communication and firms&rsquo; financial constraints shapes monetary policy transmission.</p>
   </section>
 
   <section>
@@ -243,22 +242,6 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offs
   </section>
 
 </main>
-<main class="wrap" data-view="teaching" hidden>
-  <div class="page-title"><h1>Teaching &amp; Experience</h1></div>
-
-  <section>
-    <h2>Teaching assistant, IGIDR</h2>
-    <div class="row"><span class="t">The Role of Finance in Macroeconomics<small>Instructor: Rajeswari Sengupta</small></span><span class="d">Spring 2025, 2026</span></div>
-    <div class="row"><span class="t">Energy and Environment<small>Instructor: Vinod Kumar Sharma</small></span><span class="d">Spring 2024</span></div>
-    <div class="row"><span class="t">Law and Economics of Development: Foundations<small>Instructor: P.G. Babu</small></span><span class="d">Fall 2023</span></div>
-  </section>
-
-  <section>
-    <h2>School teaching</h2>
-    <div class="row"><span class="t">School Teaching Internship, B.Sc.&ndash;B.Ed.<small>Taught Mathematics and Science to students in classes VI&ndash;X during one year of school teaching training.</small></span><span class="d">2018&ndash;2019</span></div>
-  </section>
-
-</main>
 <main class="wrap" data-view="cv" hidden>
   <div class="page-title">
     <h1>Curriculum Vitae</h1>
@@ -323,7 +306,7 @@ document.querySelectorAll("[data-links]").forEach(box => {
   });
 });
 
-const VIEWS = ["home", "research", "teaching", "cv"];
+const VIEWS = ["home", "research", "cv"];
 function show() {
   const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
   document.querySelectorAll("[data-view]").forEach(el => el.hidden = el.dataset.view !== v);
