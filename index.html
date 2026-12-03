@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Roma Kumari</title>
+<meta name="description" content="Roma Kumari, PhD candidate in Economics at IGIDR, Mumbai. On the 2026-27 academic job market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/* Roma Kumari — academic site. Formal palette: ink, navy, burgundy accent. */
+:root{
+  --ink:#1d2230; --text:#2b303b; --muted:#646b78; --faint:#8a909b;
+  --navy:#1f3a5f; --navy-2:#2c5282; --burgundy:#7b2335;
+  --bg:#ffffff; --soft:#f6f7f9; --line:#e4e7ec; --on-accent:#ffffff;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--ink:#eef1f5; --text:#d5dae2; --muted:#9aa2b0; --faint:#7c8492; --navy:#9dbbe3; --navy-2:#b9d0ee;
+        --burgundy:#e39aa8; --bg:#11151c; --soft:#171c25; --line:#262d39; --on-accent:#11151c; color-scheme:dark;}
+}
+:root[data-theme="dark"]{--ink:#eef1f5; --text:#d5dae2; --muted:#9aa2b0; --faint:#7c8492; --navy:#9dbbe3; --navy-2:#b9d0ee;
+        --burgundy:#e39aa8; --bg:#11151c; --soft:#171c25; --line:#262d39; --on-accent:#11151c; color-scheme:dark;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--navy);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--navy) 30%,transparent);transition:color .15s,border-color .15s}
+a:hover{color:var(--navy-2);border-bottom-color:currentColor}
+.wrap{max-width:880px;margin:0 auto;padding-left:max(28px,env(safe-area-inset-left,0px));padding-right:max(28px,env(safe-area-inset-right,0px))}
+strong{color:var(--ink);font-weight:600}
+
+/* ---------- header (plain, no banner) ---------- */
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px;flex-wrap:wrap}
+.brand{font:600 1.2rem/1 var(--serif);color:var(--ink);border:0;letter-spacing:.005em}
+.brand:hover{color:var(--ink)}
+nav{display:flex;gap:28px}
+nav a{font:500 .875rem var(--sans);color:var(--muted);border:0;padding:6px 0;position:relative}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="page"]{color:var(--ink)}
+nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--navy)}
+
+/* ---------- home hero ---------- */
+.hero{display:grid;grid-template-columns:230px 1fr;gap:48px;align-items:center;padding:64px 0 48px;border-bottom:1px solid var(--line)}
+.portrait{display:block;width:230px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;box-shadow:0 1px 2px rgba(16,24,40,.06),0 12px 28px -12px rgba(16,24,40,.25)}
+.hero h1{font:600 2.6rem/1.1 var(--serif);color:var(--ink);margin:0 0 10px;letter-spacing:-.01em}
+.role{font:400 1.05rem/1.55 var(--sans);color:var(--muted);margin:0 0 18px}
+.role strong{font-weight:500;color:var(--text)}
+.market{display:inline-flex;align-items:center;gap:8px;font:500 .82rem var(--sans);color:var(--burgundy);letter-spacing:.02em;margin:0 0 20px}
+.market::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--burgundy)}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.contact a{display:inline-flex;align-items:center;gap:7px;font:500 .85rem var(--sans);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 13px;background:var(--bg)}
+.contact a:hover{border-color:var(--navy);color:var(--navy)}
+.contact a.primary{background:var(--navy);border-color:var(--navy);color:var(--on-accent)}
+.contact a.primary:hover{background:var(--navy-2);border-color:var(--navy-2);color:var(--on-accent)}
+.contact svg{width:15px;height:15px;flex:none}
+
+/* ---------- sections ---------- */
+main section{padding:40px 0 4px}
+h2{font:600 1.4rem/1.3 var(--serif);color:var(--ink);margin:0 0 18px}
+.lede p{margin:0 0 1em;font-size:1.02rem}
+.interests{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.interests li{font:500 .84rem var(--sans);color:var(--text);background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 13px}
+
+/* ---------- inner page title ---------- */
+.page-title{padding:56px 0 8px}
+.page-title h1{font:600 2.2rem/1.15 var(--serif);color:var(--ink);margin:0}
+.sub{color:var(--muted);margin:.6em 0 0}
+.meta{font:.88rem var(--sans);color:var(--muted);margin:.3em 0 0}
+main>section>h2{padding-bottom:10px;border-bottom:1px solid var(--line)}
+
+/* ---------- papers ---------- */
+.paper{padding:18px 0;border-bottom:1px solid var(--line)}
+.paper:last-child{border-bottom:0}
+.paper .t{font:600 1.08rem/1.45 var(--serif);color:var(--ink);margin:0}
+.paper .co{color:var(--muted);font-size:.92rem;margin:3px 0 0}
+.paper.jmp{border:1px solid var(--line);border-left:3px solid var(--burgundy);border-radius:6px;padding:20px 22px;background:var(--soft)}
+.label{display:block;font:600 .7rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--burgundy);margin-bottom:6px}
+details{margin-top:10px}
+summary{font:500 .84rem var(--sans);color:var(--navy);cursor:pointer;list-style:none;display:inline-flex;gap:7px;align-items:center;user-select:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s;margin-right:2px}
+details[open] summary::before{transform:rotate(45deg)}
+summary:hover{color:var(--navy-2)}
+details p{margin:.8em 0 0;font-size:.96rem;line-height:1.75;color:var(--text)}
+.paper p{margin-bottom:0}
+
+/* ---------- dated rows ---------- */
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:11px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .t{color:var(--text)}
+.row .d{font:500 .84rem var(--sans);color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .t small{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+.group{font:600 1rem/1.45 var(--serif);color:var(--ink);margin:26px 0 4px}
+.group:first-of-type{margin-top:4px}
+.upcoming{font:600 .66rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy);border:1px solid currentColor;padding:1px 7px;border-radius:4px;margin-left:8px;vertical-align:2px}
+
+/* ---------- CV page ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 .88rem var(--sans);border:1px solid var(--navy);border-radius:6px;padding:9px 16px;margin-top:18px}
+.btn.primary{background:var(--navy);color:var(--on-accent)}
+.btn.primary:hover{background:var(--navy-2);color:var(--on-accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.ref h3{font:600 1.02rem var(--serif);color:var(--ink);margin:0}
+.ref p{font-size:.9rem;line-height:1.6;color:var(--muted);margin:4px 0 0}
+main p{margin:0 0 .7em}
+
+/* ---------- footer ---------- */
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 44px;color:var(--faint);font:.82rem var(--sans)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--muted);border:0}
+
+@media (max-width:720px){
+  .wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .hero{grid-template-columns:1fr;gap:24px;padding:40px 0 36px;text-align:left}
+  .portrait{width:150px}
+  .hero h1{font-size:2.1rem}
+  nav{gap:20px}
+  .row{flex-direction:column;gap:2px}
+  .page-title{padding-top:40px}
+  .page-title h1{font-size:1.9rem}
+}
+@media print{header.site,footer,.contact,.btn{display:none}}
+
+.email-text{user-select:all}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offset:3px;border-radius:3px}
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+  <a class="brand" href="#home">Roma Kumari</a>
+  <nav>
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#research" data-nav="research">Research</a>
+    <a href="#teaching" data-nav="teaching">Teaching</a>
+    <a href="#cv" data-nav="cv">CV</a>
+  </nav>
+</div></header>
+<main class="wrap home" data-view="home">
+  <div class="hero">
+    <img class="portrait" src="portrait.jpg" alt="Roma Kumari" width="230" height="288">
+    <div>
+      <h1>Roma Kumari</h1>
+      <p class="role">Ph.D. Candidate in Economics<br><strong>Indira Gandhi Institute of Development Research (IGIDR)</strong>, Mumbai</p>
+      <p class="market">On the 2026&ndash;27 academic job market</p>
+      <div class="contact" data-links>
+        <a class="primary" href="Roma_Kumari_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>Download CV</a>
+        <a href="mailto:roma@igidr.ac.in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>roma@igidr.ac.in</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="lede">
+    <h2>About</h2>
+    <p>I am a Ph.D. candidate in Economics at IGIDR, Mumbai, and expect to complete my degree in 2027. My research is in monetary economics and macro-finance. I study how monetary policy is transmitted to financial markets, both within India and across borders.</p>
+    <p>In my dissertation, <em>Monetary Policy Spillover: Actions, Words, and Uncertainty</em>, I use high-frequency data around monetary policy announcements to examine the immediate response of financial markets and institutions to monetary policy. It studies the role of economic agents, such as investors, central banks, and financial institutions, in determining that transmission.</p>
+    <p>I am advised by <strong>Rajeswari Sengupta</strong>. My thesis committee also includes Aeimit K. Lakdawala and S. Chandrasekhar.</p>
+  </section>
+
+  <section>
+    <h2>Research Interests</h2>
+    <ul class="interests">
+      <li>Monetary Economics</li><li>Macro-Finance</li><li>International Spillovers</li>
+      <li>Financial Markets and Institutions</li><li>Central Bank Communication</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Job Market Paper</h2>
+    <div class="paper jmp">
+      <p class="t">Buying the Dip, Not the Shock: Domestic Investors and Fed Spillovers &ndash; Evidence from India</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>The growth of domestic institutional investors has raised the possibility that emerging market equities are becoming less exposed to external financial shocks. This paper examines whether rising domestic institutional ownership has weakened the transmission of U.S. monetary policy to Indian equities. Using high-frequency Federal Reserve surprises and Indian stock prices from 2003 to 2026, we study aggregate market responses, transmission channels and differences across firms. Daily close-to-close returns suggest that the spillover has declined, but the overnight return, measured from the close to the next day&rsquo;s opening price, has not declined significantly. This difference reflects the timing of price adjustment and limitations of the official index opening price before the National Stock Exchange (NSE) introduced a pre-open call auction in October 2010.</p>
+        <p>The exchange rate remains the main channel of transmission. Foreign portfolio investors sell after hawkish surprises before COVID, but domestic institutional flows do not respond to Federal Reserve surprises in any period: domestic institutions buy after prices fall, not in response to the shock. At the firm level, domestic institutional ownership is not associated with a smaller response to Federal Reserve shocks. The findings suggest that a growing domestic institutional presence need not insulate domestic equity prices from U.S. monetary policy when shocks affect prices through valuation changes rather than foreign selling.</p>
+      </details>
+    </div>
+    <p class="meta" style="margin-top:14px"><a href="#research">All research &rarr;</a></p>
+  </section>
+
+  <section>
+    <h2>Upcoming</h2>
+    <div class="row"><span class="t">Winter School, Delhi School of Economics</span><span class="d">Dec 2026</span></div>
+    <div class="row"><span class="t">8th Annual Economics Conference, Ahmedabad University</span><span class="d">Jan 2027</span></div>
+  </section>
+</main>
+<main class="wrap" data-view="research" hidden>
+  <div class="page-title">
+    <h1>Research</h1>
+    <p class="sub">Thesis: <em>Monetary Policy Spillover: Actions, Words, and Uncertainty</em></p>
+  </div>
+
+  <section>
+    <h2>Job market paper</h2>
+    <div class="paper jmp" id="jmp-paper">
+      <p class="t">Buying the Dip, Not the Shock: Domestic Investors and Fed Spillovers &ndash; Evidence from India</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>The growth of domestic institutional investors has raised the possibility that emerging market equities are becoming less exposed to external financial shocks. This paper examines whether rising domestic institutional ownership has weakened the transmission of U.S. monetary policy to Indian equities. Using high-frequency Federal Reserve surprises and Indian stock prices from 2003 to 2026, we study aggregate market responses, transmission channels and differences across firms. Daily close-to-close returns suggest that the spillover has declined, but the overnight return, measured from the close to the next day&rsquo;s opening price, has not declined significantly. This difference reflects the timing of price adjustment and limitations of the official index opening price before the National Stock Exchange (NSE) introduced a pre-open call auction in October 2010.</p>
+        <p>The exchange rate remains the main channel of transmission. Foreign portfolio investors sell after hawkish surprises before COVID, but domestic institutional flows do not respond to Federal Reserve surprises in any period: domestic institutions buy after prices fall, not in response to the shock. At the firm level, domestic institutional ownership is not associated with a smaller response to Federal Reserve shocks. The findings suggest that a growing domestic institutional presence need not insulate domestic equity prices from U.S. monetary policy when shocks affect prices through valuation changes rather than foreign selling.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Other dissertation chapters</h2>
+    <div class="paper">
+      <p class="t">Evolution of Monetary Policy Communications in India and its Impact on Equity Market</p>
+      <p class="co">with Aakriti Mathur, Matthew Naylor, and Rajeswari Sengupta</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>This chapter uses intraday stock market data around RBI monetary policy announcements to examine how market volatility responds to the language of policy communication itself. We construct a Conceptual Complexity Index (CCI) to measure the complexity of RBI communication and study its effect on stock market volatility. We find that the response is concentrated within a narrow window of approximately 10 minutes following the announcement and dissipates shortly thereafter. The results suggest that how monetary policy is communicated, and not only what is decided, has measurable, albeit transient, consequences for financial market behaviour.</p>
+      </details>
+    </div>
+    <div class="paper">
+      <p class="t">Monetary Policy Announcements and Stock Market Reactions: Evidence from a Large Emerging Economy</p>
+      <p class="co">NSE Project, with Aeimit Lakdawala, Rajeswari Sengupta, Bhanu Pratap and Anirban Sanyal</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>This NSE-sponsored project studies how monetary policy shocks affect the stock returns of banks and NBFCs differently, using firm-level data on leverage, balance sheet composition, and business model heterogeneity. By comparing how these entity types respond to the same shock, the project aims to identify which firm-level characteristics amplify or dampen monetary policy transmission into financial markets.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work in progress</h2>
+    <div class="paper">
+      <p class="t">Fed Forward Guidance, Monetary Policy Spillovers to India</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>This paper asks whether Indian financial markets respond more to domestic or global monetary policy, separately identifying the effects of policy actions versus communication for both the RBI and the US Federal Reserve. Using high-frequency intraday data, I construct monetary policy shocks and estimate their effects on Indian bond markets through local projections. I find that Fed forward guidance has a substantial effect on Indian bond markets, while RBI's own forward guidance also plays a significant role.</p>
+      </details>
+    </div>
+    <div class="paper">
+      <p class="t">Information Content of Central Bank Communication: High-Frequency Evidence from India</p>
+      <p class="co">with Aeimit Lakdawala, Karthik Narayan, and Rajeswari Sengupta</p>
+      <details>
+        <summary>Abstract</summary>
+        <p>This project builds a novel high-frequency database of RBI Governor and Deputy Governor speeches, linking them to changes in policy rate expectations and asset prices to test whether speeches carry information beyond scheduled policy statements. In contrast to evidence from the US and other advanced economies, we find that RBI speeches do not carry significant independent information content for India's monetary policy shocks. This suggests communication outside formal announcements plays a more limited role in shaping expectations in India than in more developed markets.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+<main class="wrap" data-view="teaching" hidden>
+  <div class="page-title"><h1>Teaching &amp; Experience</h1></div>
+
+  <section>
+    <h2>Teaching assistant, IGIDR</h2>
+    <div class="row"><span class="t">The Role of Finance in Macroeconomics<small>Instructor: Rajeswari Sengupta</small></span><span class="d">Spring 2025, 2026</span></div>
+    <div class="row"><span class="t">Energy and Environment<small>Instructor: Vinod Kumar Sharma</small></span><span class="d">Spring 2024</span></div>
+    <div class="row"><span class="t">Law and Economics of Development: Foundations<small>Instructor: P.G. Babu</small></span><span class="d">Fall 2023</span></div>
+  </section>
+
+  <section>
+    <h2>School teaching</h2>
+    <div class="row"><span class="t">School Teaching Internship, B.Sc.&ndash;B.Ed.<small>Taught Mathematics and Science to students in classes VI&ndash;X during one year of school teaching training.</small></span><span class="d">2018&ndash;2019</span></div>
+  </section>
+
+</main>
+<main class="wrap" data-view="cv" hidden>
+  <div class="page-title">
+    <h1>Curriculum Vitae</h1>
+    <a class="btn primary" href="Roma_Kumari_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+  </div>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row"><span class="t"><strong>Ph.D. in Economics</strong>, IGIDR, Mumbai<small>Thesis: <em>Monetary Policy Spillover: Actions, Words, and Uncertainty</em><br>Advisory committee: Rajeswari Sengupta (Supervisor), Aeimit K. Lakdawala, S. Chandrasekhar</small></span><span class="d">Expected 2027</span></div>
+    <div class="row"><span class="t"><strong>M.Sc. in Mathematics</strong>, Central University of South Bihar, Gaya<small>CGPA: 8.8/10</small></span><span class="d">2019&ndash;2021</span></div>
+    <div class="row"><span class="t"><strong>B.Sc.&ndash;B.Ed. (Integrated)</strong>, Central University of South Bihar, Gaya<small>CGPA: 9.41/10</small></span><span class="d">2015&ndash;2019</span></div>
+  </section>
+
+  <section>
+    <h2>Honours and awards</h2>
+    <div class="row"><span class="t">Second Prize, Nagrika Youth Writing Contest</span><span class="d">2023</span></div>
+    <div class="row"><span class="t">Department Gold Medalist, M.Sc. Mathematics</span><span class="d">2021</span></div>
+    <div class="row"><span class="t">School &amp; Department Gold Medalist, B.Sc.&ndash;B.Ed.</span><span class="d">2019</span></div>
+    <div class="row"><span class="t">Semester Topper Scholarship: awarded in all semesters of Master's and 6 out of 8 semesters in Bachelor's programme</span><span class="d"></span></div>
+  </section>
+
+  <section>
+    <h2>Technical skills</h2>
+    <p><strong>Software &amp; programming:</strong> Python, Stata, R, MATLAB, LaTeX</p>
+    <p><strong>Databases:</strong> Prowess, Capitaline, RBI's DBIE, CEIC, EPWRF, Refinitiv, Bloomberg</p>
+  </section>
+
+  <section>
+    <h2>References</h2>
+    <div class="grid">
+      <div class="ref"><h3>Rajeswari Sengupta</h3><p>Associate Professor<br>IGIDR, Mumbai<br><a href="mailto:rajeswari@igidr.ac.in">rajeswari@igidr.ac.in</a></p></div>
+      <div class="ref"><h3>Aeimit K. Lakdawala</h3><p>Associate Professor<br>Wake Forest University, United States<br><a href="mailto:lakdawa@wfu.edu">lakdawa@wfu.edu</a></p></div>
+      <div class="ref"><h3>Aakriti Mathur</h3><p>Senior Research Economist &amp; Research Manager<br>Bank of England<br><a href="mailto:Aakriti.Mathur@bankofengland.co.uk">Aakriti.Mathur@bankofengland.co.uk</a></p></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span>&copy; 2026 Roma Kumari</span>
+  <span class="email-text">roma@igidr.ac.in</span>
+</div></footer>
+<script>
+// Profile links. Fill in a URL to show it on the home page; any link left empty ("") is hidden.
+const PROFILES = {
+  "LinkedIn":       "https://www.linkedin.com/in/romaeconomist/",
+  "Google Scholar": "",
+  "SSRN":           "",
+  "RePEc":          "",
+  "ORCID":          "",
+  "GitHub":         ""
+};
+
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+
+document.querySelectorAll("[data-links]").forEach(box => {
+  Object.entries(PROFILES).forEach(([name, url]) => {
+    if (!url) return;
+    const a = document.createElement("a");
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = ICON;
+    a.append(name);
+    box.appendChild(a);
+  });
+});
+
+const VIEWS = ["home", "research", "teaching", "cv"];
+function show() {
+  const v = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "home";
+  document.querySelectorAll("[data-view]").forEach(el => el.hidden = el.dataset.view !== v);
+  document.querySelectorAll("[data-nav]").forEach(a => {
+    if (a.dataset.nav === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  window.scrollTo(0, 0);
+}
+addEventListener("hashchange", show);
+show();
+</script>
+
+</body>
+</html>
